@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+  <div id="notes-container">
+    
+    <div id="header-bar">
+        <div id="search-container">
+            <input type="text" id="search-input" placeholder="Search titles and text...">
+            <button id="clear-search-btn" title="Clear Search Text">?</button> 
+        </div>
+        <div id="action-buttons">
+            <button id="new-note-btn" title="New Note">+</button>
+            <button id="delete-note-btn" title="Delete Selected Note">x</button>
+        </div>
+    </div>
+    
+    <div id="notes-list-section">
+      <ul id="notes-list" tabindex="0"> 
+        </ul>
+    </div>
+
+    <div id="splitter-handle"></div>
+
+    <div id="note-editor-section">
+      <textarea id="note-content-input" placeholder="Start typing your note here..."></textarea>
+    </div>
+
+    <div id="status-bar">
+      <span>Notes: <span id="note-count">0</span></span>
+      <span>Selected: <span id="selected-index">-</span></span>
+      <span>Chars: <span id="char-count">0</span></span>
+    </div>
+
+    <div id="file-actions">
+        <button id="export-btn" title="Export all notes to a file">Export Notes</button>
+        <label for="import-file" class="import-label">
+            <input type="file" id="import-file" accept=".json, .txt" style="display: none;">
+            Import Notes
+        </label>
+    </div>
+  </div>
+  <script src="browser-polyfill.js"></script>
+  <script src="sidebar.js"></script>
+</body>
+</html>
